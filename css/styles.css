@@ -22,13 +22,18 @@
 	padding: 5px 0;
 	position: absolute;
 	z-index: 1;
+	left: 50%;
+	margin-left: -60px;
 	opacity: 0;
 	transition: opacity 1s;
 }
 
+span#name:hover {
+	color: gray;
+}
 
-#name:hover #name-tooltip {
-	visibility: visible
+span#name:hover div#name-tooltip {
+	visibility: visible;
 	opacity: 1;
 }
 
